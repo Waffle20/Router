@@ -1,6 +1,6 @@
 # Router Dataplane Implementation
 
-        Am implementat dataplaneul unui router.Cand vine un
+Am implementat dataplaneul unui router.Cand vine un
 pachet pe o interfata,verificam daca pachetul este prea mic,apoi comparam cu adr
 de broadcast si cu macul interfetei si daca nu e niciuna dam drop la pachet.
 Vedem tipul pachetului si mergem intr una dintre cele 2 functii:pt arp si pt 
